@@ -1250,6 +1250,26 @@ To get started, [register](https://dataplatform.cloud.ibm.com/registration/stepo
     ],
     apiKeyUrl: "https://cloud.siliconflow.cn/account/ak",
   },
+  genmagic: {
+    title: "GenMagic",
+    provider: "genmagic",
+    description:
+      "GenMagic is an OpenAI-compatible pay-as-you-go API gateway with 400+ chat, vision, coding, and free (:free) models.",
+    longDescription:
+      "To get started with GenMagic, create an account and get an API key at [genmagic.co/get-api-key](https://genmagic.co/get-api-key).",
+    tags: [ModelProviderTags.RequiresApiKey, ModelProviderTags.OpenSource],
+    collectInputFor: [
+      {
+        inputType: "text",
+        key: "apiKey",
+        label: "API Key",
+        placeholder: "Enter your GenMagic API key",
+        required: true,
+      },
+    ],
+    packages: [{ ...models.AUTODETECT }],
+    apiKeyUrl: "https://genmagic.co/get-api-key",
+  },
   tensorix: {
     title: "Tensorix",
     provider: "tensorix",

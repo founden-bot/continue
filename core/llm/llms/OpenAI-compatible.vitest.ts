@@ -31,6 +31,7 @@ import TextGenWebUI from "./TextGenWebUI.js";
 import FunctionNetwork from "./FunctionNetwork.js";
 import NCompass from "./NCompass.js";
 import LlamaStack from "./LlamaStack.js";
+import GenMagic from "./GenMagic.js";
 import Nebius from "./Nebius.js";
 import OVHcloud from "./OVHcloud.js";
 
@@ -446,6 +447,11 @@ createOpenAISubclassTests(NCompass, {
 createOpenAISubclassTests(LlamaStack, {
   providerName: "llamastack",
   defaultApiBase: "http://localhost:8321/v1/openai/v1/",
+});
+
+createOpenAISubclassTests(GenMagic, {
+  providerName: "genmagic",
+  defaultApiBase: "https://genmagic.co/api/v1/",
 });
 
 createOpenAISubclassTests(Nebius, {

@@ -57,6 +57,7 @@ export const modelDescriptionSchema = z.object({
     "cloudflare",
     "azure",
     "ovhcloud",
+    "genmagic",
     "nebius",
     "scaleway",
     "watsonx",
